@@ -21,5 +21,3 @@ npm run dev
 - Trang chủ: http://localhost:3000/home
 - Danh sách users: http://localhost:3000/get-crud
 - Thêm user: http://localhost:3000/crud
-
-**Công nghệ:** Node.js, Express, MongoDB, Mongoose, EJS, Babel, bcryptjs
